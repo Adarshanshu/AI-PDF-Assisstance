@@ -1,0 +1,11 @@
+backend/venv/
+backend/.env
+backend/__pycache__/
+backend/**/__pycache__/
+backend/uploads/
+backend/chroma_db/
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
